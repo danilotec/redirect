@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return redirect('https://telemetria.crmedical.com.b', code=302)
+    return redirect('https://telemetria.crmedical.com.br', code=302)
 
 
 if __name__ == '__main__':
